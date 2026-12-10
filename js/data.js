@@ -155,6 +155,10 @@ const TIMELINE = [
 
 /* ---------- AWARDS (optional url + img + cap) ---------- */
 const AWARDS = [
+  { year:"2026", url:"raith-micrograph-award-2026.html",
+    img:"assets/raith-2026/micrografia.jpg",
+    cap:{ it:"La micrografia premiata al RAITH Micrograph Award 2026", en:"The micrograph awarded at the RAITH Micrograph Award 2026", es:"La micrografía premiada en el RAITH Micrograph Award 2026", fr:"La micrographie primée au RAITH Micrograph Award 2026" },
+    t:{ it:"Honorable Mention al RAITH Micrograph Award 2026 per la micrografia «Thermoelectric measurements on single suspended InAs nanowires» (dispositivo realizzato nel 2017 al NEST, Scuola Normale Superiore di Pisa), unica da un istituto italiano.", en:"Honorable Mention at the RAITH Micrograph Award 2026 for the micrograph “Thermoelectric measurements on single suspended InAs nanowires” (device made in 2017 at NEST, Scuola Normale Superiore di Pisa), the only one from an Italian institution.", es:"Honorable Mention en el RAITH Micrograph Award 2026 por la micrografía «Thermoelectric measurements on single suspended InAs nanowires» (dispositivo realizado en 2017 en el NEST, Scuola Normale Superiore di Pisa), la única procedente de una institución italiana.", fr:"Honorable Mention au RAITH Micrograph Award 2026 pour la micrographie « Thermoelectric measurements on single suspended InAs nanowires » (dispositif réalisé en 2017 au NEST, Scuola Normale Superiore de Pise), la seule provenant d'une institution italienne." } },
   { year:"2025", url:"https://news-town.it/2026/03/09/persone/allaquilano-mirko-rocci-una-menzione-speciale-nellinnovation-award-di-leonardo/",
     img:"assets/awards/leonardo-cingolani.jpg",
     cap:{ it:"Premiazione con Roberto Cingolani (AD Leonardo) — Innovation Award 2025", en:"Award ceremony with Roberto Cingolani (Leonardo CEO) — Innovation Award 2025", es:"Entrega con Roberto Cingolani (CEO de Leonardo) — Innovation Award 2025", fr:"Remise du prix avec Roberto Cingolani (PDG de Leonardo) — Innovation Award 2025" },
