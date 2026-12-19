@@ -241,7 +241,7 @@ const NEWS = [
 const FEATURED = [
 
   { img:"assets/inno-talks-4/sala.jpg", tag:NTAG.social,
-    video:"assets/inno-talks-4/reel-card.mp4?v=2", poster:"assets/inno-talks-4/reel-card.jpg?v=2",
+    video:"assets/inno-talks-4/reel-card.mp4?v=3", poster:"assets/inno-talks-4/reel-card.jpg?v=3",
     imgs:["assets/inno-talks-4/sala.jpg","assets/inno-talks-4/gruppo.jpg"],
     date:{ it:"18 dicembre 2026", en:"18 December 2026", es:"18 de diciembre de 2026", fr:"18 décembre 2026" },
     t:{ it:"Sala piena per la serata di chiusura di Inno99", en:"A full house for the closing evening of Inno99", es:"Sala llena para la velada de clausura de Inno99", fr:"Salle comble pour la soirée de clôture d'Inno99" },
