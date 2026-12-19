@@ -171,6 +171,8 @@
   .langs button:focus-visible{outline:2px solid var(--acc); outline-offset:2px}
   .reel{display:block; width:min(100%,22rem); aspect-ratio:9/16; margin:1.6rem auto .4rem; border:1px solid var(--brd); border-radius:18px; background:#000}
   .center{text-align:center}
+  .reel:fullscreen{object-fit:contain;border:0;border-radius:0;aspect-ratio:auto;width:100%;max-width:none}
+  .reel:-webkit-full-screen{object-fit:contain;border:0;border-radius:0;aspect-ratio:auto;width:100%;max-width:none}
 </style>
 </head>
 <body>
