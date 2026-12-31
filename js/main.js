@@ -12,7 +12,9 @@ const LANGS = ["it","en","es","fr"];
 /* Paste your GA4 Measurement ID here (e.g. "G-XXXXXXXXXX") to enable analytics.
    Leave empty to keep analytics disabled. Analytics loads ONLY after consent.
    Con GA_ID vuoto il banner dei cookie non compare (il sito non usa cookie).
-   Se un giorno lo riempi, aggiorna anche privacy.html (sezioni Cookie e Destinatari). */
+   Se un giorno lo riempi, aggiorna anche privacy.html (sezioni Cookie e Destinatari)
+   e la CSP delle pagine: script-src https://www.googletagmanager.com, connect-src
+   https://www.google-analytics.com https://region1.google-analytics.com. */
 const GA_ID = "";
 
 /* small HTML/attr escaper */
@@ -346,7 +348,7 @@ function initPressFilters(){
     apply(b.dataset.f);
     try{ history.replaceState(null,"",location.pathname+location.search+(b.dataset.f==="all"?"":"#"+b.dataset.f)); }catch(err){}
   });
-  const h=decodeURIComponent(location.hash.slice(1));
+  let h=""; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(err){} /* un'ancora malformata non deve fermare la pagina */
   if(/^[\w-]+$/.test(h) && h!=="all" && $(`.chip[data-f="${h}"]`,bar)) apply(h);
 }
 
