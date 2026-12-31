@@ -289,6 +289,8 @@ function pressCard(p, extra){
   const photo = p.img ? `<div class="press-photo"><img src="${p.img}" alt="" loading="lazy"></div>` : "";
   const arrow = clickable
     ? `<div class="press-arrow"><span ${L({en:"Open",es:"Abrir",fr:"Ouvrir"})}>Apri</span> →</div>`
+    : p.offline
+    ? `<div class="press-arrow press-print"><span ${L({en:"No longer online",es:"Ya no está en línea",fr:"Plus en ligne"})}>Non più online</span></div>`
     : `<div class="press-arrow press-print"><span ${L({en:"Print edition",es:"Edición impresa",fr:"Édition papier"})}>Edizione cartacea</span></div>`;
   const ev = pressEvent(p);
   const evTag = ev ? `<div class="press-ev"><span ${L({en:"Event",es:"Evento",fr:"Événement"})}>Evento</span> · ${esc(ev.t.it)}</div>` : "";
